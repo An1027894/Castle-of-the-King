@@ -1,0 +1,28 @@
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\bin\Debug\net8.0\Castle_of_the_King.exe
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\bin\Debug\net8.0\Castle_of_the_King.deps.json
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\bin\Debug\net8.0\Castle_of_the_King.runtimeconfig.json
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\bin\Debug\net8.0\Castle_of_the_King.dll
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\bin\Debug\net8.0\Castle_of_the_King.pdb
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.AssemblyInfoInputs.cache
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.AssemblyInfo.cs
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.csproj.CoreCompileInputs.cache
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.dll
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\refint\Castle_of_the_King.dll
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.pdb
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.genruntimeconfig.cache
+C:\Users\an1027894\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\ref\Castle_of_the_King.dll
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\bin\Debug\net8.0\Castle_of_the_King.exe
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\bin\Debug\net8.0\Castle_of_the_King.deps.json
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\bin\Debug\net8.0\Castle_of_the_King.runtimeconfig.json
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\bin\Debug\net8.0\Castle_of_the_King.dll
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\bin\Debug\net8.0\Castle_of_the_King.pdb
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.AssemblyInfoInputs.cache
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.AssemblyInfo.cs
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.csproj.CoreCompileInputs.cache
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.dll
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\refint\Castle_of_the_King.dll
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.pdb
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\Castle_of_the_King.genruntimeconfig.cache
+C:\Users\Andrew Neal\OneDrive - Ozarks Technical Community College\2025-spring\programming-25FA-CIS-120-101, CIS-120-CC101\Castle_of_the_King\obj\Debug\net8.0\ref\Castle_of_the_King.dll
