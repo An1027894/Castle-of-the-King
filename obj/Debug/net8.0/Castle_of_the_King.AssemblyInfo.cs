@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Castle_of_the_King")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0bcaa6d0a8f3ad7be114387cd79bd4e406a38859")]
 [assembly: System.Reflection.AssemblyProductAttribute("Castle_of_the_King")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Castle_of_the_King")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

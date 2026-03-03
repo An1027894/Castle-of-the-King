@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Andrew Neal\\OneDrive - Ozarks Technical Community College\\2025-spring\\programming-25FA-CIS-120-101, CIS-120-CC101\\Castle_of_the_King\\Castle_of_the_King.csproj": {}
+    "C:\\Users\\Andrew Neal\\OneDrive\\Documents\\GitHub\\Castle-of-the-King\\Castle_of_the_King.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Andrew Neal\\OneDrive - Ozarks Technical Community College\\2025-spring\\programming-25FA-CIS-120-101, CIS-120-CC101\\Castle_of_the_King\\Castle_of_the_King.csproj": {
+    "C:\\Users\\Andrew Neal\\OneDrive\\Documents\\GitHub\\Castle-of-the-King\\Castle_of_the_King.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Andrew Neal\\OneDrive - Ozarks Technical Community College\\2025-spring\\programming-25FA-CIS-120-101, CIS-120-CC101\\Castle_of_the_King\\Castle_of_the_King.csproj",
+        "projectUniqueName": "C:\\Users\\Andrew Neal\\OneDrive\\Documents\\GitHub\\Castle-of-the-King\\Castle_of_the_King.csproj",
         "projectName": "Castle_of_the_King",
-        "projectPath": "C:\\Users\\Andrew Neal\\OneDrive - Ozarks Technical Community College\\2025-spring\\programming-25FA-CIS-120-101, CIS-120-CC101\\Castle_of_the_King\\Castle_of_the_King.csproj",
+        "projectPath": "C:\\Users\\Andrew Neal\\OneDrive\\Documents\\GitHub\\Castle-of-the-King\\Castle_of_the_King.csproj",
         "packagesPath": "C:\\Users\\Andrew Neal\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Andrew Neal\\OneDrive - Ozarks Technical Community College\\2025-spring\\programming-25FA-CIS-120-101, CIS-120-CC101\\Castle_of_the_King\\obj\\",
+        "outputPath": "C:\\Users\\Andrew Neal\\OneDrive\\Documents\\GitHub\\Castle-of-the-King\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Andrew Neal\\AppData\\Roaming\\NuGet\\NuGet.Config"
